@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+<meta charset="UTF-8">
+<title>breakの活用</title>
+<style>
+.big_font{
+    font-size: 24px;
+}
+
+
+
+</style>
+</head>
+
+<body>
+<h3>問題</h3>
+<p>次の方程式を満たす解をJavaScriptで求めます。</p>
+<p class="big_font">x<sup>3</sup>-53x<sup>2</sup>+620x-1036=0</p>
+<p>※この方程式の解は3個あり、すべて1以上の整数です。</p>
+<button onclick="show()">結果を見る</button>
+<div id="message" class="big_font"></div>
+
+<script>
+    function show(){
+        let anser = [];
+        let count = 0;
+        let i = 0;
+        while(i <= 1000){
+           if(i*i*i  - 53*i*i + 620*i - 1036 == 0){
+                anser[count] = i;
+                 count++; 
+           }
+            if(count == 3){
+                break;
+            }   
+            i++;
+           }
+           document.getElementById('message').textContent = anser[0] + '、' + anser[1] + '、' + anser[2] + 'が解です。';
+        }
+        
+        
+   
+</script>
+
+</body>
+
+</html>
