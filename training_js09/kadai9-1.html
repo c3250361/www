@@ -5,23 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>クリックカウント</title>
     <style>
+        body{
+            margin: 0;
+        }
         #wrap{
-            width: 980px;
+            width: 70%;
             margin: 0 auto;
             text-align: center;
-            background-color: aqua;
-            padding: 10px;
+            background-color: aliceblue;
+            padding: 20px; 
+        }
+        h1{
+            text-align: center;
+            font-weight: bold;
+            font-size: 32px;
+        }
+        p{
+            text-align: center;
+        }
+        header p{
+            color: grey;
+        }
+        main{
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 10px;
+            background-color: white;
+            border-radius: 30px;
+        }
+        span{
+            color: blue;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        button{
+            width: 80%;
+            color: white;
+            font-weight: bold;
+            font-size: large;
+            background-color: blue;
+            padding: 20px 0;
+            margin: 20px;
+            border-radius: 50px;
+            border: 0;
+            
+        }
+        #anserbox{
+            background-color: azure;
+            padding: 30px 0;
+            width: 80%;
+            margin: 0 auto;
+            border-radius: 20px;
+            
+        }
+        footer{
+            padding: 20px;
+            color: darkgray;
+        }
+        #ans{
+            text-align: left;
+            width: 80%;
+            margin: 0 auto;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
     <div id="wrap">
-        <h1>Click Counter★for構文</h1>
+       <header>
+        <h1>Click Counter★swich構文</h1>
         <p>ボタンをクリックすると、クリック回数に応じて結果が変わります。</p>
-        <p>JavaScriptのfor構文を使って処理を作ってみましょう。</p>
+        <p>JavaScriptのswich構文を使って処理を作ってみましょう。</p>
+        </header>
+        <main>
         <p>クリック回数　　<span id="clickcount"></span>　回</p>
         <button onclick="A();">クリック</button>
-        <p id="anserbox"></p>
+        <p id="ans">結果</p>
+        <p id="anserbox">ここに結果が表示されます</p>
+        </main>
+        <footer>
+            <small>©JavaScript Practice-for構文&クリックイベント</small>
+        </footer>
     </div>
     
 
@@ -47,7 +111,11 @@
              place.textContent = star;
         }else if(click == 3){
             for(let i = 1;i <= 5;i++){
-                star = star + i +',';
+                 if(i = 5){
+                    star = star + i;
+                }else{
+                     star = star + i +',';
+                } 
             }
              place.textContent = star;
         }else if(click == 4){
