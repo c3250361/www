@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学園祭</title>
+</head>
+<body>
+    <h1>クレープ屋の注文</h1>
+    
+    <h3>注文</h3>
+    <select name="menu" id="syouhin">
+        <option value="苺クレープ">苺クレープ(600円・割引対象)</option>
+        <option value="チョコバナナクレープ">チョコバナナクレープ（400円・割引対象外）</option>
+        <option value="プレーンクレープ">プレーンクレープ(300円・割引対象)</option>
+    </select>
+    <input type="number">
+    <button onclick="addorder();">注文に追加</button>
+    
+    <h3>注文一覧</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>商品名</th><th>単価</th><th>数量</th><th>小計</th><th>削除</th>
+            </tr>
+        </thead>
+
+    </table>
+
+    <script>
+        function addorder(){
+            let creap = document.getElementById('syouhin').value;
+        }
+    </script>
+</body>
+</html>
